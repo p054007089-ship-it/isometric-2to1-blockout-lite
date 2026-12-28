@@ -8,12 +8,12 @@ Zero-dependency Python 3.9+ 2:1 isometric projection math, inverse diamond picki
 <p align="center">
   <strong><a href="https://p054007089.itch.io/isometric-2to1-blockout-studio" target="_blank" rel="noopener">Try the Free Browser Studio on itch.io</a></strong>
   &nbsp;&middot;&nbsp;
-  <a href="https://hocheung5.gumroad.com/l/isometric-2to1-blockout-studio/LAUNCH" target="_blank" rel="noopener">Pro Studio: 8 Layers + 3 Sizes + 4 Palettes + Godot 4 / Unity Exports + Batch CLI ($4.99 w/ Code LAUNCH, Reg. $6.99)</a>
+  <a href="https://p054007089.itch.io/isometric-2to1-blockout-studio" target="_blank" rel="noopener">Pro Studio: 8 Layers + 3 Sizes + 4 Palettes + Godot 4 / Unity Exports + Batch CLI ($4.99 on itch.io)</a>
 </p>
 
 ## Lite vs. Pro
 
-| Capability | Lite (this repo, MIT) | [Pro Studio ($4.99 w/ `LAUNCH`, Reg. $6.99)](https://hocheung5.gumroad.com/l/isometric-2to1-blockout-studio/LAUNCH) |
+| Capability | Lite (this repo, MIT) | [Pro Studio ($4.99 on itch.io)](https://p054007089.itch.io/isometric-2to1-blockout-studio) |
 | :--- | :---: | :---: |
 | 2:1 projection math, diamond picking & map validation CLI | Included | Included |
 | PNG blockout export (pure stdlib, no Pillow) | `64x32`, layers `0..1` | **3 sizes, layers `0..7`** |
