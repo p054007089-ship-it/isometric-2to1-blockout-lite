@@ -1,0 +1,9 @@
+CC0 1.0 Universal (Public Domain Dedication)
+
+All procedural starter map JSON files under maps/ in this Lite package are
+dedicated to the public domain under the CC0 1.0 Universal dedication.
+
+To the extent possible under law, the authors have waived all copyright and
+related or neighboring rights to the procedural map coordinate data in maps/.
+This work is provided "as is", without warranty of any kind, express or
+implied. Full legal text: https://creativecommons.org/publicdomain/zero/1.0/
